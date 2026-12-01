@@ -113,3 +113,6 @@ Personal development log — notes, findings, and ongoing work.
 ## 2026-11-25
 - Tidied up project structure
 - Improved log message formatting
+
+## 2026-12-02
+- Addressed feedback from self code review
