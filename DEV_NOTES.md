@@ -120,3 +120,8 @@ Personal development log — notes, findings, and ongoing work.
 ## 2026-12-02
 - Updated CI cache strategy
 - Added .editorconfig for consistent formatting
+
+## 2026-12-09
+- Reviewed open issues, added labels
+- Addressed feedback from self code review
+- Updated license year
