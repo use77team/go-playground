@@ -141,3 +141,7 @@ Personal development log — notes, findings, and ongoing work.
 ## 2026-12-23
 - Drafted initial implementation plan for v2
 - Added type hints to helper functions
+
+## 2026-12-30
+- Tested build on clean environment
+- Added inline documentation for core functions
